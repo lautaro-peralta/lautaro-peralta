@@ -10,7 +10,7 @@ deployment, and I run Lince Automate, a small software and automation studio.
 
 ### [Lince Automate](https://lince-automate.com.ar) · private code
 
-<a href="https://lince-automate.com.ar"><img src="assets/lince-banner.webp" alt="Lince: websites, apps and automation. A lynx on a rock in front of snowy mountains" width="100%"></a>
+<a href="https://lince-automate.com.ar"><img src="assets/lince-banner.webp" alt="Lince: software with instinct. A lynx on a rock in front of snowy mountains" width="100%"></a>
 
 <a href="https://lince-automate.com.ar"><img src="assets/lince-screens.webp" alt="The home page of the Lince website, and a demo of an assistant that takes a table booking over chat" width="100%"></a>
 
@@ -36,7 +36,7 @@ tests against a real database.
 
 ### Keep U Fit · private
 
-<img src="assets/keep-u-fit-banner.webp" alt="Keep U Fit: your training, your food and your team in one place. Three screens of the app: a set in progress, today and progress" width="100%">
+<img src="assets/keep-u-fit-banner.webp" alt="Keep U Fit: your training, your food and your team in one place. Three screens of the app, translated from Spanish: a set in progress, today and progress" width="100%">
 
 A training and nutrition app for the web, iOS and Android that works offline.
 Verified accounts sync their routines and sessions. Health and fitness
