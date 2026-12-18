@@ -1,33 +1,44 @@
-<p align="left">
-  <!-- Gmail -->
-  <a href="mailto:lauperalta031@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-181717?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Gmail"/>
-  </a>
-  <!-- GitHub -->
-  <a href="https://github.com/lautaro-peralta">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/lautaro-peralta-b02605394">
-    <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-  </a>
-</p>
+# Hi, I'm Lautaro 👋
 
-# Hey, I'm Lautaro!
+Systems Engineering student at [UTN Rosario](https://www.frro.utn.edu.ar/),
+Argentina. I build web products end to end, from the database to the
+deployment, and I run a small automation studio called Lince.
 
-Estudiante de Ingeniería en Sistemas de Información, en la UTN FRRo 🇦🇷
+[LinkedIn](https://www.linkedin.com/in/lautaro-peralta-b02605394) · [Email](mailto:lauperalta031@gmail.com)
 
----
+## Projects
 
-<!-- ============================== -->
-<!-- ⚙️ ESTADÍSTICAS DE GITHUB -->
-<!-- ============================== -->
-<h2 align="left"> Github Stats </h2>
+### [GarrSYS](https://github.com/lautaro-peralta/garrsys) · [live demo](https://garrsys.vercel.app)
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=lautaro-peralta&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.co
-</p>
+<a href="https://github.com/lautaro-peralta/garrsys"><img src="https://raw.githubusercontent.com/lautaro-peralta/garrsys/main/docs/screenshots/sales.webp" alt="GarrSYS sales screen with revenue, a monthly chart and the list of sales" width="640"></a>
 
+A sales management system set in the world of *Peaky Blinders*, built by a team
+of three. I led the project and wrote the
+[backend](https://github.com/lautaro-peralta/tgs-backend): sales as a single
+transaction, row locks on stock, five roles, and tests against a real database
+in CI.
 
+`TypeScript` `Express` `PostgreSQL` `Angular` `Docker`
+
+### Keep U Fit · private
+
+A training and nutrition app for the web, iOS and Android that works offline.
+Verified accounts sync their routines and sessions.
+
+`SvelteKit` `Capacitor` `Supabase`
+
+### Lince Automate · private
+
+The platform I use to run my studio: CRM, billing, client portal, monitoring,
+and an MCP server that lets AI assistants work with it. Developed with AI
+agents, under a suite of about 1,300 automated tests.
+
+`SvelteKit` `Node.js` `PostgreSQL` `Cloudflare Workers` `n8n` `MCP`
+
+## Right now
+
+- Finishing the fourth year of my degree.
+- Building a module that brings n8n into Helios, a desktop app for working with Claude.
+- Looking for a software internship in 2027, remote or abroad.
+
+I speak Spanish (native) and English, and I'm learning German.
