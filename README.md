@@ -10,7 +10,7 @@ deployment, and I run Lince Automate, a small software and automation studio.
 
 ### [Lince Automate](https://lince-automate.com.ar) · private code
 
-<a href="https://lince-automate.com.ar"><img src="assets/lince-banner.webp" alt="Lince: software with instinct. A lynx on a rock in front of snowy mountains" width="100%"></a>
+<a href="https://lince-automate.com.ar"><img src="assets/lince-banner.webp" alt="Lince: websites, apps and automation. A lynx on a rock in front of snowy mountains" width="100%"></a>
 
 <a href="https://lince-automate.com.ar"><img src="assets/lince-screens.webp" alt="The home page of the Lince website, and a demo of an assistant that takes a table booking over chat" width="100%"></a>
 
